@@ -15,7 +15,7 @@ export default function Footer() {
           aria-hidden
         >
           <div className="font-display text-[clamp(3rem,14vw,12rem)] font-extrabold leading-[0.85] tracking-[-0.04em] text-transparent [-webkit-text-stroke:1px_#2f3138]">
-            КРОЙ<span className="text-oak-400">.</span>ЦЕХ
+            МИЛЛИ<span className="text-oak-400">.</span>МЕТР
           </div>
         </motion.div>
 
@@ -31,10 +31,10 @@ export default function Footer() {
               +7 (495) 123-45-67
             </a>
             <a
-              href="mailto:zakaz@kroycex.ru"
+              href="mailto:zakaz@millimetr.pro"
               className="block text-sm text-steel-300 transition-colors hover:text-white"
             >
-              zakaz@kroycex.ru
+              zakaz@millimetr.pro
             </a>
             <div className="mt-5 flex flex-wrap gap-2">
               {[
@@ -106,7 +106,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-5 border-t border-ink-700/70 pt-6 text-xs text-steel-400 sm:flex-row sm:items-center">
-          <div>© {year} КРОЙ.ЦЕХ. Все права защищены.</div>
+          <div>© {year} Миллиметр. Все права защищены.</div>
           <div className="flex items-center gap-5">
             <a href="#" className="transition-colors hover:text-white">
               Политика конфиденциальности

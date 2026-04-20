@@ -35,7 +35,7 @@ export default function Header() {
         <a
           href="#top"
           className="group flex items-center gap-2.5 text-white"
-          aria-label="КРОЙ.ЦЕХ — на главную"
+          aria-label="Миллиметр — на главную"
         >
           <span className="relative inline-flex h-9 w-9 items-center justify-center">
             <svg
@@ -63,7 +63,7 @@ export default function Header() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-[15px] font-bold tracking-tight">
-              КРОЙ<span className="text-oak-400">.</span>ЦЕХ
+              МИЛЛИ<span className="text-oak-400">.</span>МЕТР
             </span>
             <span className="text-[10px] uppercase tracking-[0.24em] text-steel-400">
               CNC Woodcut
